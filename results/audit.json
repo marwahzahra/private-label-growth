@@ -1,0 +1,15 @@
+{
+  "source_commit": "5b5d06192b9856edd04e4d405787af2f2e4a1fef",
+  "categories": 295,
+  "screened_categories": 88,
+  "flagged_categories": 4,
+  "spend_in_scope": 4104706.28,
+  "overall_pl_share": 0.2182,
+  "share_vs_repeat_ratio_rank_corr": 0.895,
+  "rules": {
+    "min_households": 1000,
+    "min_pl_triers": 100,
+    "pl_share_below": "overall",
+    "min_repeat_ratio": 0.85
+  }
+}

@@ -1,0 +1,6 @@
+duckdb>=1.1
+matplotlib>=3.9
+openpyxl>=3.1
+pandas>=2.2
+pyarrow>=17
+pyreadr>=0.5
