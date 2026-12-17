@@ -1,6 +1,6 @@
 # Where should a grocer grow its private-label range?
 
-*Built by Marwah Al Zahra with AI coding assistance.*
+*Built by Marwah Al Zahra.*
 
 **Bath tissue is the strongest candidate.** Private label holds 15.8% of bath tissue spend, below the 21.8% average across categories. Yet shoppers who try the store brand come back almost as often as national-brand buyers: 31.9% buy it again within eight weeks, against 36.5% for national brands. Within the same product types, its median price per item is about 37% of the national-brand median. Three smaller categories pass the same screen: frozen breakfast foods, miscellaneous dairy and frozen pies and desserts.
 
